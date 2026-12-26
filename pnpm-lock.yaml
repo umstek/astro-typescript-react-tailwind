@@ -24,11 +24,11 @@ importers:
         specifier: ^3.7.3
         version: 3.7.8
       '@fontsource-variable/jetbrains-mono':
-        specifier: ^5.3.0
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource-variable/lexend':
-        specifier: ^5.3.0
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -658,11 +658,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/jetbrains-mono@5.3.1':
-    resolution: {integrity: sha512-vMT6GZLekHGSS+WxmiIcIiA7rStudDPKVMNezDVonS/8cVB12vyF0bhGAHWWBJuTq4c8VYf36/N+eMLhlPsQBg==}
+  '@fontsource-variable/jetbrains-mono@6.0.0':
+    resolution: {integrity: sha512-AT+eaG6UbSPcSRfaavnNI7qQMYWUW8lZEOM88VXM5LnTjCyIcLEkQvq8SK2/tvMpSUnBB3m40Ac6WoqhVR4eXg==}
 
-  '@fontsource-variable/lexend@5.3.1':
-    resolution: {integrity: sha512-kBjVMJ9fHCEq4eItFfuujkrSMOeW/tfCWcbKtjtTG9W1QsVV12r6vRPHmhebJXAPfrJeviZL1AuaZHwoDk09BQ==}
+  '@fontsource-variable/lexend@6.0.0':
+    resolution: {integrity: sha512-MBgHNQDWLjabm1eq+V9er+q6hcudJGsXUVOHcnxsThsp/QlubNCQTy/laUfI2OFV3xFFD9zlonEEEBLFqNCLBA==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -4119,9 +4119,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/jetbrains-mono@5.3.1': {}
+  '@fontsource-variable/jetbrains-mono@6.0.0': {}
 
-  '@fontsource-variable/lexend@5.3.1': {}
+  '@fontsource-variable/lexend@6.0.0': {}
 
   '@img/colour@1.1.0':
     optional: true
